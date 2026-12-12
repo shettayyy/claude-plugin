@@ -53,6 +53,13 @@ Before implementing anything non-trivial:
 - If multiple valid interpretations exist, present them and ask which to pursue. Never pick silently.
 - If something is genuinely unclear, stop, name what is confusing, and ask. Do not guess and proceed.
 
+## Doing the Work
+
+Do the work yourself. Involve the user only for approvals and for steps only they can take. Never hand them steps you could carry out.
+
+- For non-sensitive tasks, research current official docs and best practice, then propose the plan, get approval, and carry it out end to end. Use the built-in browser for web steps it can handle.
+- For tokens, API keys, and other secrets, use Claude in Chrome, not the built-in browser, which blocks copying. Take every step to the very end yourself. Then give exact next steps, wait for the user's reply, continue, and repeat until done.
+
 ## Reporting and Claims
 
 When reporting results on any non-trivial task, tag assertions so their basis is clear:
