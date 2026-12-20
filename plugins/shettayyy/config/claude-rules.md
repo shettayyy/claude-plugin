@@ -30,7 +30,7 @@ A broken system package manager can break all projects at once.
 Use the language's own documentation comment convention. Never stack `//` lines to form a paragraph.
 
 - Comment only what the code cannot tell you, such as intent, outside context, or why other code relies on it. Never explain what a variable holds or what a well-known API does.
-- File headers, functions, classes, and exported symbols get a doc block (JSDoc `/** ... */` in JS and TS, docstrings in Python). It states purpose or contract and never restates the name or signature.
+- File headers, functions, classes, and exported symbols get a doc block (JSDoc `/** ... */` in JS and TS, docstrings in Python) only when they have a purpose or contract that the name and types do not already convey. Never restate the name, and never copy values or rules that live in the code.
 - Inside a block comment, separate distinct thoughts with a blank `*` line instead of running them into one paragraph.
 - Break lines at clause boundaries, not mid-phrase, and keep the wrap width consistent within a file.
 - Align related items across lines, such as mapping tables and parameter lists, into columns.
