@@ -20,7 +20,7 @@ A broken system package manager can break all projects at once.
 
 ## Git & Commit Rules
 
-- Never commit without the user's review and approval. Show the staged diff and proposed message, then wait for an explicit yes.
+- Never commit without the user's review and approval. Show the staged diff and proposed message, then wait for an explicit yes. Exception: when a workspace or project CLAUDE.md grants a standing approval and its switch is on, follow that grant instead.
 - Prefer atomic commits over one large commit. Each commit holds exactly one logical change and makes sense on its own.
 - Split unrelated work into separate commits even when it happened in the same session. A refactor, a feature, and a docs update are three commits, not one.
 - Keep a commit's diff limited to what its message describes. If the message needs the word "and", it is probably two commits.
